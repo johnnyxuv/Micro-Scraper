@@ -1,0 +1,14 @@
+[project]
+name = "micro-scraper"
+version = "0.0.1"
+description = "Tiny, pragmatic web page scraper"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "requests>=2.31.0",
+  "beautifulsoup4>=4.12.0",
+]
+
+[project.scripts]
+micro-scraper = "micro_scraper.cli:main"
+
