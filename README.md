@@ -22,6 +22,11 @@ micro-scraper https://example.com --select "h1, p" --json out.json
 - v0.3: Simple tests + fixtures
 - v0.4: CLI polish and helpful errors
 
+## Install (editable)
+
+```
+pip install -e .
+```
+
 ## License
 MIT
-
