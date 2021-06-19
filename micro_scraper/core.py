@@ -28,7 +28,7 @@ def _ensure_deps():
 def scrape_text(url: str, selectors: Optional[List[str]] = None, timeout: float = 10.0) -> ScrapeResult:
     _ensure_deps()
     sel = selectors or ["body"]
-    resp = requests.get(url, timeout=timeout)
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "micro-scraper/0.0.1"})
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
     found: List[str] = []
@@ -38,4 +38,3 @@ def scrape_text(url: str, selectors: Optional[List[str]] = None, timeout: float 
             if txt:
                 found.append(txt)
     return ScrapeResult(url=url, selectors=sel, texts=found)
-
