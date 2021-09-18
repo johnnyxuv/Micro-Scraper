@@ -1,0 +1,6 @@
+ [general]
+ ignore = T1, body-is-missing
+ 
+ [title]
+ max-length = 72
+ 
