@@ -9,3 +9,5 @@ build
 coverage
 tmp
 AGENTS.md
+scripts/*.tmp
+*.coverage
